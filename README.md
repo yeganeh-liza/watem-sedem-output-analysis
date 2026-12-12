@@ -10,6 +10,7 @@ summary of catchment sediment results.
 - Parsed the "name: value (unit)" lines into a Python dictionary
 - Calculated the deposition ratio and the export ratio
 - Summarised the results in a pandas table
+- Visualized the result in a graph 
 
 ## Results
 | Parameter | Value |
